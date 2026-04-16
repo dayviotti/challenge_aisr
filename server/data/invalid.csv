@@ -1,0 +1,13 @@
+source_id,transaction_date,currency,amount,description,counterparty_name,counterparty_tax_id,counterparty_email,counterparty_role,cost_type
+TX-0101,2026-02-01,ARS,125000.00,"Compra de materia prima","Aceros del Sur SA",30-71234567-8,compras@acerosdelsur.com,SUPPLIER,COST
+TX-0102,2026-02-31,ARS,45000.50,"Fecha inválida (día inexistente)","Inmobiliaria Centro SRL",30-70999888-1,admin@inocentro.com,SUPPLIER,EXPENSE
+TX-0103,2026/02/03,USD,3200.00,"Formato de fecha incorrecto (no ISO)","Cloud Tools Inc",99-1234567-0,billing@cloudtools.example,SUPPLIER,EXPENSE
+TX-0104,2026-02-04,ARS,"98.000,00","Monto no parseable (coma decimal)","Logística Pampeana",27-33445566-3,operaciones@logpampeana.com,SUPPLIER,COST
+TX-0105,2026-02-05,AR$,250000.00,"Moneda inválida","Grupo Andino",33-55667788-9,facturacion@grupoandino.com,CUSTOMER,EXPENSE
+TX-0106,2026-02-06,ARS,18000.00,"Email inválido","Banco Río de la Plata",30-12312312-3,soporte@@bancorioplata.com,SUPPLIER,EXPENSE
+TX-0107,2026-02-07,ARS,76000.00,"Tax ID faltante","Higiene Total",,ventas@higienetotal.com,SUPPLIER,EXPENSE
+TX-0108,2026-02-08,ARS,140000.00,"Rol inválido","Repuestos Norte SA",30-99887766-5,compras@repuestosnorte.com,PARTNER,COST
+TX-0109,2026-02-09,USD,-1500.00,"Monto negativo (no permitido)","Estudio Pixel",20-11223344-5,contacto@estudiopixel.com,SUPPLIER,EXPENSE
+TX-0110,,ARS,210000.00,"Fecha requerida ausente","Tienda Mayorista Sur",30-55443322-1,compras@mayoristasur.com,CUSTOMER,EXPENSE
+TX-0111,2026-02-10,ARS,210000.00,"Clasificación inválida","Tienda Mayorista Sur",30-55443322-1,compras@mayoristasur.com,CUSTOMER,OPERATING
+TX-0112,2026-02-10,ARS,abc,"Monto no numérico","Tienda Mayorista Sur",30-55443322-1,compras@mayoristasur.com,CUSTOMER,EXPENSE

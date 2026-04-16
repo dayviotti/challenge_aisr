@@ -1,0 +1,19 @@
+# Environment
+.env
+*.env.local
+
+# SQLite
+*.db
+*.sqlite
+
+# Docker volumes
+db_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

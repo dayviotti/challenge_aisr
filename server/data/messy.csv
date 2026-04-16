@@ -1,0 +1,13 @@
+ID,Date,CurrencyCode,Amount,Details,Vendor/Client,CUIT-CUIL,Mail,Type,CostOrExpense,Extra_JSON
+m-001,01/02/2026,AR$,"125.000,00","Compra MP: acero laminado","ACEROS DEL SUR S.A.","30 71234567 8",compras@acerosdelsur.com,proveedor,costo,"{\"centro_costo\":\"Planta 1\",\"tags\":[\"mp\",\"metal\"]}"
+m-002,2026-02-02,ARS,45000.50,"Alquiler oficina - feb","Inmobiliaria Centro SRL","30-70999888-1",admin@inmocentro.com,SUPPLIER,gasto,"{\"periodo\":\"2026-02\"}"
+m-003,Feb 03 2026,usd,"1,500.00","SaaS licencia anual","Cloud Tools Inc","99-1234567-0",billing@cloudtools.example,vendor,opex,"{\"vendor_system\":\"stripe\"}"
+m-004,04-02-2026,ARS,"98.000","Flete insumos (logistica)","Logística Pampeana","27-33445566-3",operaciones@logpampeana.com,PROVEEDOR,Cost,"{\"kms\":1200}"
+m-005,2026/02/05,ARS,250000,"Servicio consultoría (venta)","Grupo Andino","33-55667788-9",facturacion@grupoandino.com,cliente,?,"{\"invoice\":{\"number\":\"F0001-00001234\"}}"
+m-006,2026-02-06,ARS,18000,"Comisiones bancarias y mantenimiento","BANCO RIO DE LA PLATA","30-12312312-3",soporte@bancorioplata.com,bank,expense,"{\"account\":\"CC-123\"}"
+m-007,2026-02-07,ARS,"76.000,00","Insumos limpieza","Higiene Total","30-66554433-2",ventas@higienetotal.com,Proveedor,indirect,"{\"items\":[{\"sku\":\"CLN-01\",\"qty\":10}]}"
+m-008,2026-02-08,ARS,"140000","Repuestos máquina - CAPEX?","Repuestos Norte SA","30-99887766-5",compras@repuestosnorte.com,supplier,capex,"{\"asset\":true,\"useful_life_months\":36}"
+m-009,2026-02-09,USD,"-1500","Nota de crédito proveedor","Estudio Pixel","20-11223344-5",contacto@estudiopixel.com,vendor,opex,"{\"credit_note\":true}"
+m-010,2026-02-10,ARS,210000,"VENTA producto terminado","Tienda Mayorista Sur","30-55443322-1",compras@mayoristasur.com,Client,venta,"{\"channel\":\"wholesale\"}"
+m-011,10/02/2026,ARS,210000,"Pago por servicios profesionales - honorarios","Estudio Legal & Asociados","30-00011122-3",contacto@estudiolegal.com,partner,,"{\"retenciones\":{\"iibb\":\"3%\"}}"
+m-012,2026-02-11,EUR,"2.345,67","Compra de insumo importado","Proveedor Europa GmbH","EU-123456",ventas@proveedoreuropa.example,Proveedor,costo,"{\"incoterm\":\"CIF\"}"
